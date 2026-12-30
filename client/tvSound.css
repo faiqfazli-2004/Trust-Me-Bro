@@ -1,0 +1,116 @@
+.tvSound {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  gap: 8px;
+  z-index: 8;
+  transition: opacity 160ms ease;
+  color: var(--ink);
+}
+.tvSound.paired {
+  right: 70px;
+}
+.tvSound.asleep {
+  opacity: 0;
+  pointer-events: none;
+}
+.tvSound button {
+  min-height: 44px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-weight: 850;
+  line-height: 1;
+  border-radius: 10px;
+}
+.tvSound > button {
+  background: var(--ink);
+  color: white;
+}
+.tvSound > button:first-child,
+.tvSound .testCue {
+  color: var(--ink);
+  background: var(--yellow);
+  border: 2px solid var(--ink);
+  box-shadow: 2px 2px 0 var(--ink);
+  padding: 0 13px;
+}
+.tvSound > button.enabled {
+  background: var(--mint);
+}
+.tvSound button:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+.tvSound button:active:not(:disabled) {
+  transform: translateY(2px);
+}
+.tvSound > button[aria-expanded='true'] {
+  background: white;
+  color: var(--ink);
+}
+#tv-mix {
+  position: absolute;
+  top: 56px;
+  right: 0;
+  background: var(--cream);
+  border: var(--edge);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  width: min(285px, calc(100vw - 36px));
+  padding: 8px 18px 18px;
+  display: grid;
+  gap: 12px;
+  max-height: calc(100dvh - 90px);
+  overflow: auto;
+}
+#tv-mix > div,
+#tv-mix label span {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#tv-mix button[aria-label] {
+  margin-right: -10px;
+}
+#tv-mix label {
+  gap: 1px;
+}
+#tv-mix label b {
+  font-variant-numeric: tabular-nums;
+}
+#tv-mix input {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  height: 27px;
+  cursor: pointer;
+  accent-color: var(--blue);
+  background: transparent;
+  touch-action: pan-y;
+}
+#tv-mix small {
+  font-weight: 750;
+}
+#tv-mix kbd {
+  border: 1px solid;
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: white;
+}
+@media (max-width: 375px) {
+  .tvSound.paired #tv-mix {
+    right: -50px;
+  }
+  .tvSound > button:first-child {
+    padding: 0 8px;
+    font-size: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tvSound {
+    transition: none;
+  }
+}

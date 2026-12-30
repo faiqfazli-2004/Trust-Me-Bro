@@ -1,0 +1,83 @@
+dialog:has(.newGame) .dialog {
+  padding: clamp(18px, 4.5vw, 28px);
+}
+.newGame {
+  gap: 14px;
+  text-align: left;
+}
+.newGame h2 {
+  padding-right: 28px;
+  font-size: clamp(1.65rem, 6vw, 2.2rem);
+}
+.newGame h2 + p {
+  margin-top: -7px;
+  font-size: 0.92rem;
+}
+.newGame .resetList {
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.newGame .resetList p {
+  padding: 12px;
+  display: flex;
+  gap: 10px;
+  background: #ffe0e6;
+  line-height: 1.4;
+}
+.newGame .resetList p + p {
+  background: #d4f8e9;
+  border-top: 2px solid var(--ink);
+}
+.newGame .resetList svg {
+  flex: none;
+  width: 19px;
+}
+.newGame .row {
+  font-size: 0.92rem;
+  gap: 6px 12px;
+}
+.newGame .textLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.newGame [role='alert'] {
+  color: #a01d33;
+  font-weight: 750;
+}
+.resetActions {
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;
+  gap: 12px;
+}
+.newGame .resetActions .btn {
+  font-size: 1.05rem;
+  min-height: 46px;
+  padding: 8px;
+}
+@media (max-width: 425px) {
+  .newGame {
+    font-size: 0.94rem;
+    gap: 12px;
+  }
+  .newGame .resetActions .btn {
+    font-size: 0.97rem;
+  }
+}
+@media (max-height: 640px) {
+  dialog:has(.newGame) .dialog {
+    padding: 14px;
+  }
+  .newGame {
+    gap: 10px;
+    font-size: 0.9rem;
+  }
+  .newGame .resetList p {
+    padding: 8px;
+    gap: 6px;
+  }
+  .newGame input {
+    padding: 7px;
+  }
+}

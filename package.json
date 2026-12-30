@@ -1,0 +1,52 @@
+{
+  "name": "trust-me-bro-2027",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "dev": "npm run build && npm start",
+    "build": "vite build",
+    "test": "node --test tests/*.test.js",
+    "reset-owner": "node --env-file-if-exists=.env server/reset.js",
+    "test:browser": "npm run build && node tests/browser.js",
+    "rehearse": "npm run build && node tests/rehearsal.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.0",
+    "@fontsource/caveat": "^6.0.1",
+    "@fontsource/lilita-one": "^6.0.0",
+    "@fontsource/titan-one": "^6.0.0",
+    "@hyzyla/pdfium": "^3.0.1",
+    "@matbee/libreoffice-converter": "^2.7.2",
+    "@vercel/blob": "^3.0.1",
+    "@vercel/functions": "^4.0.8",
+    "canvas-confetti": "^1.9.4",
+    "express": "^5.3.0",
+    "helmet": "^9.0.0",
+    "lucide-react": "^1.96.0",
+    "luxon": "^3.7.2",
+    "mp4box": "^2.6.0",
+    "multer": "^2.5.0",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
+    "ws": "^8.23.4",
+    "yauzl": "^3.4.0",
+    "yazl": "^3.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright-core": "^1.66.1",
+    "pptxgenjs": "4.0.0",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.6"
+  },
+  "overrides": {
+    "image-size": "2.4.0"
+  }
+}

@@ -1,0 +1,27 @@
+node_modules/
+.private/
+dist/
+.tmp/
+tmp/
+*.log
+*.sqlite*
+.vercel
+.env*
+!.env.example
+packed-office/
+*.zip
+output/
+
+# Private exports, local keys and machine-specific build files
+FIRST-ACCESS.txt
+*.db
+*.pem
+*.key
+*.p12
+*.bak
+*.tar*
+coverage/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

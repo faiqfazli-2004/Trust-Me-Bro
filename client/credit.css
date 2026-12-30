@@ -1,0 +1,137 @@
+.developerCredit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 12px;
+  font-size: 0.94rem;
+  font-weight: 700;
+  border-radius: 6px;
+}
+.developerCredit strong {
+  position: relative;
+  isolation: isolate;
+  font: 700 1.6rem/1 var(--marker);
+  transform: rotate(-3deg);
+}
+.developerCredit strong::before {
+  content: '';
+  position: absolute;
+  inset: 66% -4% -4%;
+  z-index: -1;
+  background: var(--yellow);
+  clip-path: polygon(2% 0, 100% 14%, 96% 100%, 0 90%);
+}
+.developerCredit svg:last-child {
+  transform: rotate(12deg);
+  transition: transform 0.2s;
+}
+.developerCredit:is(:hover, :focus-visible) strong::before {
+  background: var(--mint);
+}
+.developerCredit:is(:hover, :focus-visible) svg:last-child {
+  transform: translateY(-4px) rotate(-10deg);
+}
+dialog:has(.royAward) {
+  max-width: min(440px, 92%);
+  background: var(--grid) var(--cream);
+}
+.dialog:has(.royAward) {
+  --mascot-size: clamp(104px, 21dvh, 160px);
+  padding: 24px 16px 28px;
+  isolation: isolate;
+}
+.dialog:has(.royAward) .cross {
+  border-radius: 50%;
+  outline-offset: -2px;
+}
+.royAward {
+  text-align: center;
+  line-height: 1.3;
+}
+.royAward::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: calc(var(--mascot-size) + 32px);
+  background:
+    radial-gradient(#18204026 1px, transparent 1.4px) 0 0 / 8px 8px,
+    repeating-conic-gradient(from 0deg at 50% 100%, #fff4 0 12deg, transparent 12deg 24deg),
+    var(--yellow);
+  border-bottom: var(--edge);
+  z-index: -1;
+}
+.royAward canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+.royBanner {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  font-size: 0.8rem;
+  font-weight: 950;
+  background: white;
+  padding: 4px 12px;
+  border-radius: 30px;
+  border: 2px solid;
+  box-shadow: 2px 2px var(--ink);
+}
+.royAward .bro {
+  display: block;
+  width: var(--mascot-size);
+  margin: 8px auto -4px;
+}
+.royAward h2 {
+  font:
+    400 clamp(2.1rem, 10vw, 3.45rem)/1 'Titan One',
+    var(--display);
+  text-transform: uppercase;
+  transform: rotate(-3deg);
+  color: var(--red);
+  -webkit-text-stroke: 0.08em var(--ink);
+  paint-order: stroke fill;
+  text-shadow: 0 0.08em var(--ink);
+}
+.royByline {
+  font-size: clamp(0.85rem, 3.6vw, 1rem);
+  font-weight: 800;
+  margin-top: 16px;
+}
+.royAward ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  list-style: none;
+  margin: 20px auto 16px;
+  padding: 0;
+  max-width: 320px;
+}
+.royAward li {
+  font: 400 clamp(1.1rem, 4.8vw, 1.4rem)/1.12 var(--display);
+  border: 2px solid;
+  padding: 6px 12px;
+  border-radius: 8px;
+  box-shadow: 2px 2px var(--ink);
+  transform: rotate(-2deg);
+}
+.royAward li:nth-child(2) {
+  transform: rotate(3deg);
+}
+.royJoke {
+  font: 700 clamp(1.18rem, 5.9vw, 1.45rem)/1.1 var(--marker);
+  margin-bottom: 20px;
+}
+.royAward .btn {
+  min-height: 48px;
+  font-size: 1rem;
+  padding: 10px 16px;
+}
